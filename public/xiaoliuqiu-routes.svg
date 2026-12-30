@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 555" width="400" height="555" role="img" aria-labelledby="title desc">
+<title id="title">小琉球五線選程圖</title>
+<desc id="desc">上北下南，白沙港在東北，西岸由美人洞往山豬溝與烏鬼洞。下方是五條路線的停靠順序，圖形不按比例。</desc>
+<rect width="400" height="555" rx="18" fill="#e2f1ef"/>
+<path fill="#fff9e8" stroke="#6ca49b" stroke-width="2" d="M255 39 Q285 34 292 55 L304 63 310 55 Q354 65 340 108 L301 151 Q270 179 246 226 L195 257 Q147 299 110 274 L79 247 Q63 220 97 174 L137 129 Q158 91 203 73Z"/>
+<g fill="#103b48" font-family="sans-serif" font-size="16">
+<path fill="#103b48" d="M33 17l-8 24 8-5 8 5Z"/><text x="25" y="61">北</text>
+<text x="57" y="35" font-weight="700" font-size="20">小琉球</text>
+<circle cx="254" cy="40" r="5"/><text x="200" y="27">花瓶岩</text>
+<circle cx="297" cy="62" r="5"/><text x="300" y="45">白沙港</text>
+<circle cx="338" cy="85" r="5"/><text x="315" y="112">中澳沙灘</text>
+<circle cx="262" cy="80" r="5"/><text x="187" y="85">遊客中心</text>
+<circle cx="167" cy="104" r="5"/><text x="99" y="101">美人洞</text>
+<circle cx="223" cy="134" r="5"/><text x="234" y="140">三隆宮</text>
+<circle cx="96" cy="182" r="5"/><text x="35" y="187">山豬溝</text>
+<circle cx="174" cy="201" r="5"/><text x="185" y="207">碧雲寺</text>
+<circle cx="90" cy="253" r="5"/><text x="25" y="265">烏鬼洞</text>
+<text x="255" y="276" font-size="14">方位示意・非等比例</text>
+<rect x="10" y="295" width="380" height="250" rx="13" fill="#fffef9"/>
+<g transform="translate(0 321)" fill="#9b3c2c">
+<text x="21" y="6" font-weight="700">A 人文</text>
+<path d="M129 0H338" stroke="#9b3c2c" stroke-width="2" stroke-dasharray="5 4"/>
+<g transform="translate(129 0)"><circle r="5"/><text y="6" text-anchor="middle" stroke="#fffef9" stroke-width="8" paint-order="stroke">碧雲寺</text></g><g transform="translate(233 0)"><circle r="5"/><text y="6" text-anchor="middle" stroke="#fffef9" stroke-width="8" paint-order="stroke">三隆宮</text></g><g transform="translate(337 0)"><circle r="5"/><text y="6" text-anchor="middle" stroke="#fffef9" stroke-width="8" paint-order="stroke">白沙港</text></g></g>
+<g transform="translate(0 370)" fill="#176348">
+<text x="21" y="6" font-weight="700">B 生態</text>
+<path d="M129 0H338" stroke="#176348" stroke-width="2" stroke-dasharray="5 4"/>
+<g transform="translate(129 0)"><circle r="5"/><text y="6" text-anchor="middle" stroke="#fffef9" stroke-width="8" paint-order="stroke">美人洞</text></g><g transform="translate(233 0)"><circle r="5"/><text y="6" text-anchor="middle" stroke="#fffef9" stroke-width="8" paint-order="stroke">山豬溝</text></g><g transform="translate(337 0)"><circle r="5"/><text y="6" text-anchor="middle" stroke="#fffef9" stroke-width="8" paint-order="stroke">烏鬼洞</text></g></g>
+<g transform="translate(0 419)" fill="#14598d">
+<text x="21" y="6" font-weight="700">C 濱海</text>
+<path d="M129 0H338" stroke="#14598d" stroke-width="2" stroke-dasharray="5 4"/>
+<g transform="translate(129 0)"><circle r="5"/><text y="6" text-anchor="middle" stroke="#fffef9" stroke-width="8" paint-order="stroke">花瓶岩</text></g><g transform="translate(233 0)"><circle r="5"/><text y="6" text-anchor="middle" stroke="#fffef9" stroke-width="8" paint-order="stroke">白沙港</text></g><g transform="translate(337 0)"><circle r="5"/><text y="6" text-anchor="middle" stroke="#fffef9" stroke-width="8" paint-order="stroke">中澳沙灘</text></g></g>
+<g transform="translate(0 468)" fill="#803c81">
+<text x="21" y="6" font-weight="700">D 親子</text>
+<path d="M129 0H338" stroke="#803c81" stroke-width="2" stroke-dasharray="5 4"/>
+<g transform="translate(129 0)"><circle r="5"/><text y="6" text-anchor="middle" stroke="#fffef9" stroke-width="8" paint-order="stroke">白沙港</text></g><g transform="translate(233 0)"><circle r="5"/><text y="6" text-anchor="middle" stroke="#fffef9" stroke-width="8" paint-order="stroke">遊客中心</text></g><g transform="translate(337 0)"><circle r="5"/><text y="6" text-anchor="middle" stroke="#fffef9" stroke-width="8" paint-order="stroke">花瓶岩</text></g></g>
+<g transform="translate(0 517)" fill="#895800">
+<text x="21" y="6" font-weight="700">E 鄉野</text>
+<path d="M129 0H338" stroke="#895800" stroke-width="2" stroke-dasharray="5 4"/>
+<g transform="translate(129 0)"><circle r="5"/><text y="6" text-anchor="middle" stroke="#fffef9" stroke-width="8" paint-order="stroke">遊客中心</text></g><g transform="translate(233 0)"><circle r="5"/><text y="6" text-anchor="middle" stroke="#fffef9" stroke-width="8" paint-order="stroke">山豬溝</text></g><g transform="translate(337 0)"><circle r="5"/><text y="6" text-anchor="middle" stroke="#fffef9" stroke-width="8" paint-order="stroke">碧雲寺</text></g></g>
+</g></svg>

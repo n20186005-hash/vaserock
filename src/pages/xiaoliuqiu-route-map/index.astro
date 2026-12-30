@@ -1,0 +1,260 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+
+const title = "小琉球旅遊地圖｜從白沙港出發的五條主題路線";
+const description = "用五色地圖選小琉球人文、生態、濱海、親子或鄉野路線。對照 601 公車換乘、步行時間與景區票務，先排好回白沙港的時間。";
+const routes = [
+  {
+    "id": "A",
+    "name": "人文",
+    "heading": "從香火走回港口",
+    "time": "約 2.5–3 小時",
+    "color": "#9b3c2c",
+    "lead": "想讀懂聚落信仰，上午先搭車到島內，再順著回港方向換車。祭典日先問站牌有沒有移動，遇到隊伍就留在路旁，拍人或壇前儀式先徵得同意。",
+    "stops": [
+      {
+        "label": "碧雲寺",
+        "href": "/biyun-temple/",
+        "transfer": "白沙搭 601 約 22 分鐘",
+        "stay": "上午留 20–30 分鐘",
+        "note": "一般參拜免票。先在廟前看屋脊與山坡的高低關係，入殿收起相機。"
+      },
+      {
+        "label": "三隆宮",
+        "href": "/sanlong-temple/",
+        "transfer": "再搭 601 約 2 分鐘",
+        "stay": "近午留 20–30 分鐘",
+        "note": "一般參拜免票。找一找門神與王爺信仰的線索，別停在正門通道。"
+      },
+      {
+        "label": "白沙觀光港",
+        "href": "/baisha-tourist-harbor/",
+        "transfer": "續搭 601 約 3 分鐘",
+        "stay": "午餐留 40–50 分鐘",
+        "note": "公共區免票。從港外看彩色售票建築，找好回程窗口再去街上吃飯。"
+      }
+    ],
+    "tip": "例如在白沙搭 09:10，09:32 到碧雲寺，10:07 再上車，10:09 到三隆宮，10:44 續搭，10:47 回港。加上用餐與找站時間，抓到中午較從容。"
+  },
+  {
+    "id": "B",
+    "name": "生態",
+    "heading": "沿西岸找珊瑚礁森林",
+    "time": "約 5–6 小時",
+    "color": "#176348",
+    "lead": "適合願意走階梯的人。三站都屬收費景區，第一站就問清楚聯票範圍和封閉段，票根留到最後。雨後若石階濕滑就縮成一站。",
+    "stops": [
+      {
+        "label": "美人洞",
+        "href": "/beauty-cave/",
+        "transfer": "白沙搭 601 約 4 分鐘",
+        "stay": "早上留 40–50 分鐘",
+        "note": "入口購票。沿開放步道看石灰岩孔隙，讓眼睛適應明暗後再走階梯。"
+      },
+      {
+        "label": "山豬溝",
+        "href": "/shanzhugou/",
+        "transfer": "再搭 601 約 5 分鐘",
+        "stay": "上午留 45–60 分鐘",
+        "note": "入口驗票。沿林蔭看樹根如何攀住礁石，窄段先讓對向旅客通過。"
+      },
+      {
+        "label": "烏鬼洞",
+        "href": "/wugui-cave/",
+        "transfer": "再搭 601 約 2 分鐘",
+        "stay": "中午留 45–60 分鐘",
+        "note": "入口驗票。從開放外徑看岩壁和榕樹，怕窄可略過洞段。"
+      }
+    ],
+    "tip": "可搭 08:25，08:29 抵美人洞，09:49 續搭，09:54 到山豬溝。若能趕上 11:04 的車，11:06 就到烏鬼洞。錯過可先吃自備午餐，12:29 再搭。烏鬼洞回白沙車程約 16 分鐘，先查下一班。"
+  },
+  {
+    "id": "C",
+    "name": "濱海",
+    "heading": "從海蝕柱拍到港東沙岸",
+    "time": "約 1.5–2 小時",
+    "color": "#14598d",
+    "lead": "適合輕裝攝影。早上趁光線還柔和，用港邊道路串起兩側景觀。沿途不必訂水上活動，風浪大就留在港內公共區。",
+    "stops": [
+      {
+        "label": "花瓶岩",
+        "href": "/",
+        "transfer": "白沙往西步行約 5–10 分鐘",
+        "stay": "早上留 20–25 分鐘",
+        "note": "岸上公共觀景處免票。先拍岩柱輪廓，再把海平線放進背景，不踏上礁盤。"
+      },
+      {
+        "label": "白沙觀光港",
+        "href": "/baisha-tourist-harbor/",
+        "transfer": "循原路走約 5–10 分鐘",
+        "stay": "上午留 10–15 分鐘",
+        "note": "公共區免票。用防波堤和進港船隻比對尺度，避開上下船動線。"
+      },
+      {
+        "label": "中澳沙灘",
+        "href": "/zhongao-beach/",
+        "transfer": "走港東道路預留 10–15 分鐘",
+        "stay": "日照轉強前留 15–20 分鐘",
+        "note": "只看入口外的公共視野，免票。比較沙岸和岩岸的弧線，若有管制就折返。"
+      }
+    ],
+    "tip": "留 15 分鐘走回白沙，另外預留報到時間。兩處海岸之間走陸路，別沿水邊抄近路。"
+  },
+  {
+    "id": "D",
+    "name": "親子",
+    "heading": "先認船，再找花瓶",
+    "time": "約 1.5–2.5 小時",
+    "color": "#803c81",
+    "lead": "適合孩子第一次搭船。先決定回程集合點，再按體力選擇是否走坡道。推車家庭出發前先問遊客中心無障礙入口。",
+    "stops": [
+      {
+        "label": "白沙觀光港",
+        "href": "/baisha-tourist-harbor/",
+        "transfer": "下船後留 5–10 分鐘出港",
+        "stay": "上午留 10–15 分鐘",
+        "note": "公共區免票。牽好孩子找回程船公司的招牌，拍下集合點。"
+      },
+      {
+        "label": "琉球遊客中心",
+        "href": "/liuqiu-visitor-center/",
+        "transfer": "從港邊步行上坡留 10–15 分鐘",
+        "stay": "開館後留 20–30 分鐘",
+        "note": "一般諮詢免票。拿張地圖，讓孩子從平台找剛才下船的地方。"
+      },
+      {
+        "label": "花瓶岩",
+        "href": "/",
+        "transfer": "下坡回港再往西走，合計留 20–30 分鐘",
+        "stay": "中午前留 15–20 分鐘",
+        "note": "岸上觀景免票。請孩子用手在空中描出瓶頸，成人站在靠海的一側。"
+      }
+    ],
+    "tip": "若孩子走完坡道已累，就在港邊休息。從花瓶岩走回集合點再留 15–20 分鐘，另計船公司要求的報到時間。"
+  },
+  {
+    "id": "E",
+    "name": "鄉野",
+    "heading": "從港邊山腰到島內聚落",
+    "time": "約 3.5–4.5 小時",
+    "color": "#895800",
+    "lead": "想慢慢看地形與村落，可從山腰認方向，繞西岸林地，再坐車進內陸。先帶水和簡餐，查好山豬溝出發的班次，免得午間久候。",
+    "stops": [
+      {
+        "label": "琉球遊客中心",
+        "href": "/liuqiu-visitor-center/",
+        "transfer": "從白沙搭 601 約 2 分鐘",
+        "stay": "上午開館後留 15–20 分鐘",
+        "note": "諮詢免票。從平台看屋頂順坡排列，問清西岸步道狀況再出發。"
+      },
+      {
+        "label": "山豬溝",
+        "href": "/shanzhugou/",
+        "transfer": "再搭 601 約 7 分鐘",
+        "stay": "上午留 40–55 分鐘",
+        "note": "入口購票。挑一段開放林徑聽鳥聲，回站前把午餐垃圾帶走。"
+      },
+      {
+        "label": "碧雲寺",
+        "href": "/biyun-temple/",
+        "transfer": "搭 601 經南岸約 13 分鐘",
+        "stay": "午間留 20–30 分鐘",
+        "note": "一般參拜免票。從廟前公共道路看聚落與坡地，別走入民宅庭院。"
+      }
+    ],
+    "tip": "例如 09:45 從白沙出發，10:22 從遊客中心續搭，10:29 到山豬溝。留出午餐空檔，12:29 上車，12:42 到碧雲寺，13:17 搭車約 5 分鐘回白沙。"
+  }
+];
+const faq = [
+  ["只有兩小時，還能去山豬溝嗎？","若兩小時後要搭船，留在白沙港比較從容。走到花瓶岩再原路回來，確認報到時間後才決定要不要加中澳沙灘。"],
+  ["不租機車，601 可以隨到隨搭嗎？","要按班表走。車上幾分鐘的路，下一班可能要等一個多小時。先選回港班次，再往前推算各站最晚離開時間。"],
+  ["三個收費景區都要走完嗎？","不用。想看林蔭選山豬溝，對洞穴地形有興趣可選美人洞或烏鬼洞。先確認當天開放範圍與票種，再決定是否加站。"],
+  ["岸上一定能看到海龜嗎？","沒有保證。把觀察重點放在海蝕地形與植被。若海龜出現，留在原處遠觀，別為拍照靠近、包圍或阻擋牠。"]
+];
+---
+<BaseLayout title={title} path="/xiaoliuqiu-route-map/" description={description} type="article"
+  breadcrumbs={[{name:"首頁",path:"/"},{name:title,path:"/xiaoliuqiu-route-map/"}]}>
+  <article class="container journey">
+    <nav aria-label="麵包屑"><a href="/">花瓶岩首頁</a> ／ 小琉球旅遊地圖</nav>
+    <p class="eyebrow">白沙觀光港出發 · 步行與 601 公車</p>
+    <h1>{title}</h1>
+    <div class="plan">
+      <figure>
+        <a href="/xiaoliuqiu-routes.svg"><img src="/xiaoliuqiu-routes.svg" width="400" height="555" alt="小琉球五色路線圖，東北港區可步行，西岸景區和內陸廟宇可搭公車。點圖放大，逐站順序見下文。" /></a>
+        <figcaption>上圖看方位，下圖由左往右讀。虛線只表示順序，請依道路指標行走。</figcaption>
+      </figure>
+      <div>
+        <h2>先看回程船，再選一條線</h2>
+        <p>想拍海岸或帶孩子認船，留在港邊就夠了。若有半天，可以往西走森林步道，或搭車到島內看廟宇與村落。五條線各自往返白沙，時間包含島上移動和休息，船程與報到另計。</p>
+        <nav aria-label="選擇主題">{routes.map(r => (
+          <a class="choice" href={"#route-"+r.id} style={{borderLeftColor:r.color}}><strong>{r.id} {r.name}線</strong><span>{r.time}</span></a>
+        ))}</nav>
+      </div>
+    </div>
+    <section>
+      <h2>怎麼到白沙港？</h2>
+      <p>從東港選停靠<a href="https://www.dbnsa.gov.tw/attraction/AttractionPage?a=187">白沙觀光港</a>的船，航程約 25 分鐘。訂票時核對兩端碼頭、報到期限與停航處理方式。若船票寫的是大福，先重新安排上島接駁。</p>
+      <p>下列車程按<a href="https://www.taiwantrip.com.tw/Frontend/Route/Schedule?routeId=R0125">台灣好行 601 逐站時刻表</a>估算，不含候車與找入口。下車參觀後要等另一班。出發日再查<a href="https://www.taiwanbus.tw/eBUSPage/Query/QueryResult.aspx?rno=06010">公路客運即時動態</a>，提早回站。步行時間是行程預留值，遇到人潮、坡道或推車請多留時間。</p>
+    </section>
+    {routes.map(r => (
+      <section id={"route-"+r.id}>
+        <p class="eyebrow" style={{color:r.color}}>{r.id} {r.name}線 · {r.time}</p>
+        <h2>{r.heading}</h2>
+        <p>{r.lead}</p>
+        <ol style={{borderLeftColor:r.color}}>
+          {r.stops.map(s => (
+            <li>
+              <h3><a href={s.href}>{s.label}</a></h3>
+              <strong>{s.transfer} · {s.stay}</strong>
+              <p>{s.note}</p>
+            </li>
+          ))}
+        </ol>
+        <aside class="section-note"><span aria-hidden="true">i</span><p>{r.tip}</p></aside>
+        {r.id === "B" && (
+          <aside class="snorkel" aria-labelledby="snorkel-title">
+            <h3 id="snorkel-title">另排時段｜花瓶岩附近的教練帶隊浮潛</h3>
+            <p>只想看海蝕柱，可以走<a href="#route-C">濱海線</a>，在花瓶岩岸上公共觀景處免費看海。若想看水下生態，Bear Diving 的付費項目包含教練帶隊浮潛與水下攝影，約 1.5–2 小時，花瓶岩觀景無須購買這項體驗。</p>
+            <p>建議另留半天，預訂前先核對合格業者、參加限制、集合點與取消辦法，另計報到、更衣及回港時間。能否下水及實際地點由教練依天候和海況決定，請勿自行下水。野生海龜不一定現身，遇到時保持距離，不追逐、不觸摸、不餵食。</p>
+            <a class="booking" rel="sponsored noopener noreferrer" href={"https://affiliate.klook.com/redirect?aid=151277&aff_adid=1723373&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F19952-snorkeling-experience-xiaoliuqiu-kenting%2F"}>到 Klook 查看浮潛場次與費用</a>
+            <p class="disclosure">透過這個推廣連結完成預訂，本站可能獲得佣金。點擊後將前往 Klook，平台可能使用 Cookie 追蹤推薦來源。請參閱 <a href="https://www.klook.com/zh-TW/policy/">Klook 隱私政策</a>、<a href="https://www.klook.com/zh-TW/cookiepolicy/">Cookie 政策</a>及<a href="/privacy-policy/">本站隱私權政策</a>。</p>
+          </aside>
+        )}
+      </section>
+    ))}
+    <section>
+      <h2>行前準備與岸上守則</h2>
+      <p>暑假、連假先確認去回船位，夏日把曝曬路段排在上午。遇到風浪警示先問船公司，岸邊封閉就取消該段。查<a href="https://www.dbnsa.gov.tw/zh-tw/TripInfo/Articles?a=525">景區票務與服務時間</a>，帶乘船證件、優惠證明、少量現金及電子票證，離線存好票券、班表和保險聯絡資料。</p>
+      <p>五條自助路線全程不下水、不進潮間帶。遵守<a href="https://activity.dbnsa.gov.tw/turtle/ch/page-4.html">官方賞龜守則</a>，不追逐、不觸碰、不餵食、不干擾，不公開巢位。發現騷擾可撥海巡 118。也可參考<a href="/sea-turtle/">海龜保育</a>、<a href="/family-guide/">親子注意事項</a>及<a href="/map/">花瓶岩定位</a>。</p>
+    </section>
+    <section class="faq-section">
+      <h2>小琉球行程常見問題</h2>
+      <div class="faq-list">{faq.map(([q,a],i) => <details><summary><span aria-hidden="true">0{i+1}</span>{q}<span aria-hidden="true">＋</span></summary><p>{a}</p></details>)}</div>
+    </section>
+  </article>
+</BaseLayout>
+
+<style>
+  .journey { max-width: 960px; padding-block: clamp(100px,12vw,160px); line-height: 1.85; overflow-wrap: anywhere; }
+  .journey > nav { margin-bottom: 2rem; }
+  h1 { font-size: clamp(2.1rem,5vw,4rem); line-height: 1.22; margin: 1rem 0 2rem; letter-spacing: -.04em; }
+  h2 { font-size: clamp(1.45rem,3vw,2.1rem); line-height: 1.4; margin: .5rem 0 1rem; }
+  h3 { font-size: 1.24rem; }
+  .plan { display: grid; grid-template-columns: minmax(0,400px) minmax(0,1fr); gap: 2rem; align-items: center; }
+  figure { margin: 0; }
+  img { width: 100%; height: auto; }
+  figcaption { color: var(--muted); font-size: .88rem; }
+  section { margin-top: 2.6rem; border-top: 1px solid var(--line); padding-top: 2rem; scroll-margin-top: 90px; }
+  a { color: var(--ocean-deep); text-decoration: underline; text-underline-offset: .22em; }
+  .choice { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem; background: var(--foam); border-left: 6px solid; padding: .8rem; margin-top: .7rem; }
+  ol { border-left: 3px dashed; padding-left: 2.4rem; list-style: decimal; margin: 1.6rem 0; }
+  li, p + p { margin-top: 1.25rem; }
+  .journey .faq-list summary { grid-template-columns: 26px 1fr auto; }
+  .journey :is(a,summary):focus-visible { outline: 3px solid var(--ocean); outline-offset: 3px; }
+  @media (max-width: 760px) { .plan { grid-template-columns: 1fr; } figure { max-width: 400px; margin: auto; } }
+  .snorkel { margin-top: 1.6rem; border: 1px solid var(--line); padding: clamp(14px, 3vw, 28px); background: var(--foam); border-radius: 16px; }
+  .snorkel h3 { margin-bottom: .65rem; }
+  .snorkel .booking { display: flex; box-sizing: border-box; width: 100%; min-height: 64px; align-items: center; justify-content: center; padding: 14px; margin: 1.25rem 0 .65rem; border-radius: 10px; background: #083d49; color: #fff; text-align: center; line-height: 1.5; text-decoration: none; font-weight: 750; }
+  .snorkel .booking:hover { background: #052d37; text-decoration: underline; }
+  .snorkel .disclosure { font-size: .95rem; color: var(--ocean-ink); }
+</style>
