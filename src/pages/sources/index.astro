@@ -1,6 +1,7 @@
 ---
 import InfoLayout from "@/layouts/InfoLayout.astro";
 import { authoritativeSources, vaseRock } from "@/data/site";
+import { liuqiuWeather } from "@/data/weather";
 ---
 <InfoLayout title="資料來源與查核" description="彙整花瓶岩的官方景點資訊、地圖、潮汐、天氣及生態保育來源，方便出發前交叉查證。" path="/sources/">
   <h2>主要參考資料</h2>
@@ -12,7 +13,7 @@ import { authoritativeSources, vaseRock } from "@/data/site";
   <h2>景點與交通</h2>
   <p>花瓶岩位於屏東縣琉球鄉，位置與導航請參閱<a href={vaseRock.placeUrl} target="_blank" rel="noopener noreferrer">花瓶岩 Google 地圖地點頁</a>；景點背景與官方旅遊消息以<a href={vaseRock.govtTourismUrl} target="_blank" rel="noopener noreferrer">大鵬灣國家風景區管理處</a>資料為參考。</p>
   <h2>天氣、潮汐與海況</h2>
-  <p>本站天氣功能使用 <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a> 預報資料。沿岸潮汐、波浪與警報另請參閱<a href="https://www.cwa.gov.tw/V8/C/M/tide.html" target="_blank" rel="noopener noreferrer">中央氣象署潮汐預報</a>。天氣預報不能替代現場海況判斷。</p>
+  <p>天氣與警報請查閱中央氣象署的<a href={liuqiuWeather.forecast} target="_blank" rel="noopener noreferrer">琉球鄉天氣預報</a>及<a href={liuqiuWeather.warnings} target="_blank" rel="noopener noreferrer">天氣警特報</a>。沿岸潮汐請參閱<a href="https://www.cwa.gov.tw/V8/C/M/tide.html" target="_blank" rel="noopener noreferrer">中央氣象署潮汐預報</a>。天氣預報不能替代現場海況判斷。</p>
   <h2>生態與安全</h2>
   <p>海龜及海洋保育規範請參考<a href="https://www.oca.gov.tw/" target="_blank" rel="noopener noreferrer">海洋委員會海洋保育署</a>及現場主管機關公告。</p>
   <h2>評價與圖片</h2>

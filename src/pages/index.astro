@@ -10,7 +10,6 @@ import GeneralItineraries from "@/components/GeneralItineraries.astro";
 import VisitorEtiquette from "@/components/VisitorEtiquette.astro";
 import HistoryFolklore from "@/components/HistoryFolklore.astro";
 import { vaseRock } from "@/data/site";
-import { fetchWeather } from "@/data/weather";
 
 const homeFaq = [
   {
@@ -43,24 +42,6 @@ const faqSchema = {
     }
   }))
 };
-
-// Server-side 抓取天氣（build time SSR），給 WeatherCard 作為初始資料。
-// 若上游失敗或沒有網路，仍可優雅降級；前端腳本會再從 /api/weather 重新抓取。
-let initialWeather = null;
-try {
-  initialWeather = await fetchWeather({
-    latitude: vaseRock.latitude,
-    longitude: vaseRock.longitude,
-    locationLabel: vaseRock.fullName
-  });
-} catch (error) {
-  console.warn(
-    JSON.stringify({
-      message: "build-time weather fetch failed",
-      error: error instanceof Error ? error.message : String(error)
-    })
-  );
-}
 ---
 
 <BaseLayout
@@ -194,7 +175,7 @@ try {
 
   <section class="weather-section">
     <div class="container">
-      <WeatherCard initialData={initialWeather} />
+      <WeatherCard />
     </div>
   </section>
 

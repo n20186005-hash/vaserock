@@ -8,7 +8,7 @@
 - Astro `output: "static"`（不依赖 `@astrojs/cloudflare` 适配器）
 - Tailwind CSS v4
 - @astrojs/sitemap
-- 动态接口（天气）由 Cloudflare Workers 入口 `src/worker.js` 提供
+- 天气模块提供中央气象署的琉球乡预报与警特报链接
 
 ## 目录结构
 
@@ -16,12 +16,11 @@
 astro.config.mjs        # Astro 配置（output: static）
 wrangler.jsonc          # Cloudflare Workers 部署配置（Static Assets 模式）
 src/
-  worker.js             # Workers 入口：重定向 / API / 静态资源 / 响应头
+  worker.js             # Workers 入口：重定向 / 静态资源 / 响应头
   pages/                # Astro 页面
   components/           # Astro 组件
   data/                 # 站点数据（site.ts / guides.ts）
 public/                 # 静态资源（构建时复制到 dist/）
-functions/              # ⚠️ 已废弃（Pages Functions），逻辑已迁移至 src/worker.js
 ```
 
 ## 本地开发
@@ -34,7 +33,7 @@ pnpm run dev
 ```
 
 使用 Wrangler 在本地模拟 Workers + Static Assets 的完整运行环境
-（含 `/api/weather`、重定向与安全响应头）：
+（含重定向与安全响应头）：
 
 ```bash
 pnpm install
@@ -59,9 +58,6 @@ pnpm run deploy
 
 ## 迁移说明（Cloudflare Pages → Workers）
 
-- 原 `functions/` 下的 Pages Functions 已重构进 `src/worker.js` 的
-  `export default { async fetch(request, env, ctx) }`，参数映射：
-  `context.request → request`、`context.env → env`、`context.waitUntil → ctx.waitUntil`。
 - `public/_redirects` 与 `public/_headers` 已移除，重定向与响应头全部由
   `src/worker.js` 接管，避免 Wrangler 解析 `_redirects` 报
   `Only relative URLs are allowed [code: 100324]` 错误。
